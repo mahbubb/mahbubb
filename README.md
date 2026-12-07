@@ -14,6 +14,8 @@ Backend Development
 
 ASP.NET Core API in .NET 10
 
+Microsoft.Extensions.AI, Ollama, cloud LLM providers; Claude AI for code generation, refactoring, debugging, and code review
+
 Frontend Development
 
 Angular TypeScript and JavaScript HTML5, CSS, and jQuery
